@@ -38,6 +38,9 @@ public class Personaje {
             dirección = 1;
         }
     }
+
+    //fgfhjhsjkdshdfksdhk
+
     public void updateFrame(PApplet p5){
         if(p5.frameCount% speedImagen ==0){
             numFrame++;
