@@ -28,7 +28,6 @@ public class Moviment extends PApplet {
         xs[6] = 600; ys[6] = 250;
         xs[7] = 700; ys[7] = 550;
         xs[8] = 800; ys[8] = 250;
-        //hola
 
         numTrayecto = 0;
         t = 0;
